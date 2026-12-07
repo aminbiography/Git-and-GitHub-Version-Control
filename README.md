@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 17">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17-green?style=for-the-badge" alt="aminbiography | Repository No. 17">
   <img src="https://img.shields.io/badge/Development-Git%20%26%20GitHub-purple?style=for-the-badge" alt="Development: Git & GitHub">
 </p>
 
