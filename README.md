@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17?colorA=green&colorB=skyblue&style=for-the-badge" alt="aminbiography | Repository No. 17">
-  <img src="https://img.shields.io/badge/Development-Git%20%26%20GitHub?colorA=green&colorB=purple&style=for-the-badge" alt="Development: Git & GitHub">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17?style=for-the-badge&colorA=green&colorB=skyblue" alt="aminbiography | Repository No. 17">
+  <img src="https://img.shields.io/badge/Development-Git%20%26%20GitHub?style=for-the-badge&colorA=green&colorB=purple" alt="Development: Git & GitHub">
 </p>
 
 ---
