@@ -15,6 +15,244 @@ A practical reference guide to Git commands, GitHub repository management, versi
 
 ---
 
+### **Typical Git Workflow**
+
+#### **First Commit**
+
+```
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin <repository-url>.git
+git push -u origin main
+```
+
+#### **Push Updated Changes**
+
+```
+git add .
+git commit -m "Update project files"
+git push origin main
+```
+
+#### **Check Status and Push Updated Changes**
+
+```
+git status
+git add .
+git commit -m "Update project files"
+git push origin main
+```
+
+#### **Pull with Rebase and Push**
+
+```
+git pull --rebase origin main
+git push -u origin main
+```
+
+#### **Pull with Rebase and Push**
+
+```
+git pull --rebase origin main
+git add .
+git commit -m "Update project files"
+git push origin main
+```
+
+#### **Push an Existing Repository from the Command Line**
+
+```
+git remote add origin <repository-url>.git
+git branch -M main
+git push -u origin main
+```
+
+### **Other Important Git Commands**
+
+#### **Check Repository Status**
+
+```
+git status
+```
+
+#### **Check Remote Repository**
+
+```
+git remote -v
+```
+
+#### **Fetch Remote Changes**
+
+```
+git fetch origin
+```
+
+#### **Pull Latest Changes**
+
+```
+git pull origin main
+```
+
+#### **Clone an Existing Repository**
+
+```
+git clone <repository-url>
+```
+
+#### **Create and Switch to a New Branch**
+
+```
+git switch -c <branch-name>
+```
+
+#### **List All Branches**
+
+```
+git branch
+```
+
+#### **Switch Branch**
+
+```
+git switch <branch-name>
+```
+
+#### **Rename Current Branch**
+
+```
+git branch -M main
+```
+
+#### **Merge a Branch**
+
+```
+git merge <branch-name>
+```
+
+#### **Delete a Local Branch**
+
+```
+git branch -d <branch-name>
+```
+
+#### **View Commit History**
+
+```
+git log --oneline
+```
+
+#### **View Detailed Commit History**
+
+```
+git log --oneline --graph --all
+```
+
+#### **Check Unstaged Changes**
+
+```
+git diff
+```
+
+#### **Check Staged Changes**
+
+```
+git diff --staged
+```
+
+#### **Unstage a File**
+
+```
+git restore --staged <filename>
+```
+
+#### **Discard Uncommitted Changes**
+
+```
+git restore <filename>
+```
+
+#### **Stash Changes**
+
+```
+git stash
+```
+
+#### **List Stashed Changes**
+
+```
+git stash list
+```
+
+#### **Restore Stashed Changes**
+
+```
+git stash pop
+```
+
+#### **Apply Stashed Changes Without Removing Them**
+
+```
+git stash apply
+```
+
+#### **Add a New Remote Repository**
+
+```
+git remote add origin <repository-url>.git
+```
+
+#### **Change Remote Repository URL**
+
+```
+git remote set-url origin <repository-url>.git
+```
+
+#### **Push a New Branch**
+
+```
+git push -u origin <branch-name>
+```
+
+#### **Delete a Remote Branch**
+
+```
+git push origin --delete <branch-name>
+```
+
+#### **Revert a Commit**
+
+```
+git revert <commit-hash>
+```
+
+#### **Reset to the Previous Commit**
+
+```
+git reset --soft HEAD~1
+```
+
+#### **Amend the Last Commit**
+
+```
+git commit --amend -m "Updated commit message"
+```
+
+#### **Create an Annotated Tag**
+
+```
+git tag -a v1.0.0 -m "Version 1.0.0"
+```
+
+#### **Push All Tags**
+
+```
+git push origin --tags
+```
+
+---
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -240,61 +478,6 @@ git pull origin main
 
 ```bash
 git fetch origin
-```
-
-
-### Typical Git Workflow
-
-#### First Commit
-
-```bash
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin <repository-url>.git
-git push -u origin main
-```
-
-#### **Push Updated Changes**
-
-```
-git add .
-git commit -m "Update project files"
-git push origin main
-```
-
-#### **Check Status and Push Updated Changes**
-
-```
-git status
-git add .
-git commit -m "Update project files"
-git push origin main
-```
-
-#### **Pull with Rebase and Push**
-
-```
-git pull --rebase origin main
-git push -u origin main
-```
-
-#### **Pull with Rebase and Push**
-
-```
-git pull --rebase origin main
-git add .
-git commit -m "Update project files"
-git push origin main
-```
-
-#### Push an Existing Repository from the Command Line
-
-```bash
-git remote add origin <repository-url>.git
-git branch -M main
-git push -u origin main
 ```
 
 ---
