@@ -15,6 +15,43 @@ A practical reference guide to Git commands, GitHub repository management, versi
 
 ---
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Project Objectives](#project-objectives)
+- [Git and GitHub Fundamentals](#git-and-github-fundamentals)
+- [Getting Started](#getting-started)
+- [Git Configuration](#git-configuration)
+- [Repository Setup](#repository-setup)
+- [Essential Git Workflow](#essential-git-workflow)
+- [Branch Management](#branch-management)
+- [Remote Repository Management](#remote-repository-management)
+- [Commit and History Management](#commit-and-history-management)
+- [Comparing Changes](#comparing-changes)
+- [Undoing and Recovering Changes](#undoing-and-recovering-changes)
+- [Stashing Changes](#stashing-changes)
+- [Tags and Releases](#tags-and-releases)
+- [Advanced Git Commands](#advanced-git-commands)
+- [GitHub Repository Workflows](#github-repository-workflows)
+- [Git Command Quick Reference](#git-command-quick-reference)
+- [GitHub README Markdown Guide](#github-readme-markdown-guide)
+  - [Headings](#1-headings)
+  - [Nested Lists](#2-nested-lists)
+  - [Font and Text Formatting](#3-font-and-text-formatting)
+  - [Inline Code and Code Blocks](#4-inline-code-and-code-blocks)
+  - [Mathematical Expressions](#5-mathematical-expressions)
+  - [Images and Hyperlinks](#6-images-and-hyperlinks)
+  - [Horizontal Rules](#7-horizontal-rules)
+  - [Blockquotes](#8-blockquotes)
+  - [Tables](#9-tables)
+  - [Task Lists](#10-task-lists)
+  - [Combined Markdown Example](#11-combined-markdown-example)
+- [Useful Resources](#useful-resources)
+- [Author](#author)
+- [License](#license)
+
+---
+
 ### **Typical Git Workflow**
 
 #### **First Commit**
@@ -250,43 +287,6 @@ git tag -a v1.0.0 -m "Version 1.0.0"
 ```
 git push origin --tags
 ```
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Project Objectives](#project-objectives)
-- [Git and GitHub Fundamentals](#git-and-github-fundamentals)
-- [Getting Started](#getting-started)
-- [Git Configuration](#git-configuration)
-- [Repository Setup](#repository-setup)
-- [Essential Git Workflow](#essential-git-workflow)
-- [Branch Management](#branch-management)
-- [Remote Repository Management](#remote-repository-management)
-- [Commit and History Management](#commit-and-history-management)
-- [Comparing Changes](#comparing-changes)
-- [Undoing and Recovering Changes](#undoing-and-recovering-changes)
-- [Stashing Changes](#stashing-changes)
-- [Tags and Releases](#tags-and-releases)
-- [Advanced Git Commands](#advanced-git-commands)
-- [GitHub Repository Workflows](#github-repository-workflows)
-- [Git Command Quick Reference](#git-command-quick-reference)
-- [GitHub README Markdown Guide](#github-readme-markdown-guide)
-  - [Headings](#1-headings)
-  - [Nested Lists](#2-nested-lists)
-  - [Font and Text Formatting](#3-font-and-text-formatting)
-  - [Inline Code and Code Blocks](#4-inline-code-and-code-blocks)
-  - [Mathematical Expressions](#5-mathematical-expressions)
-  - [Images and Hyperlinks](#6-images-and-hyperlinks)
-  - [Horizontal Rules](#7-horizontal-rules)
-  - [Blockquotes](#8-blockquotes)
-  - [Tables](#9-tables)
-  - [Task Lists](#10-task-lists)
-  - [Combined Markdown Example](#11-combined-markdown-example)
-- [Useful Resources](#useful-resources)
-- [Author](#author)
-- [License](#license)
 
 ---
 
