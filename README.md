@@ -242,13 +242,59 @@ git pull origin main
 git fetch origin
 ```
 
+
 ### Typical Git Workflow
 
+#### First Commit
+
 ```bash
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin <repository-url>.git
+git push -u origin main
+```
+
+#### **Push Updated Changes**
+
+```
+git add .
+git commit -m "Update project files"
+git push origin main
+```
+
+#### **Check Status and Push Updated Changes**
+
+```
 git status
 git add .
 git commit -m "Update project files"
 git push origin main
+```
+
+#### **Pull with Rebase and Push**
+
+```
+git pull --rebase origin main
+git push -u origin main
+```
+
+#### **Pull with Rebase and Push**
+
+```
+git pull --rebase origin main
+git add .
+git commit -m "Update project files"
+git push origin main
+```
+
+#### Push an Existing Repository from the Command Line
+
+```bash
+git remote add origin <repository-url>.git
+git branch -M main
+git push -u origin main
 ```
 
 ---
